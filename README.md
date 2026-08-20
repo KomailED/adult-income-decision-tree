@@ -73,12 +73,6 @@ Download [`adult.csv`](https://www.kaggle.com/datasets/wenruliu/adult-income-dat
 3. To skip retraining, load the saved best pipeline directly: `joblib.load("best_estimator.pkl")`, then jump to the evaluation/feature-importance cells.
 4. Review the classification reports, the two saved tree visualizations, and the top-20 feature importance chart.
 
-## 📌 Notes & Possible Improvements
-
-- The notebook's final summary table and "top features" bullet are left as fill-in-the-blank placeholders — fill them in with your actual run's F1 scores and top features once you've executed the full pipeline.
-- Rows with missing values are dropped rather than imputed; if missingness isn't random (e.g., concentrated in specific occupations/countries), this could introduce bias worth checking.
-- A single Decision Tree has an inherent variance ceiling. Comparing against ensemble methods (Random Forest, XGBoost/LightGBM) would likely improve both performance and robustness of the feature importance ranking.
-
 ## 📄 License
 
 This project is for educational purposes as part of the MFT Machine Learning course.
